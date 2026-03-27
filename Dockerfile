@@ -13,6 +13,7 @@ RUN --mount=type=cache,target=/root/.cache/pip \
     pip install --prefer-binary -r requirements.txt
 
 COPY app.py ./app.py
+COPY artifacts ./artifacts
 
 EXPOSE 8085
 
