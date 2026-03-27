@@ -12,6 +12,7 @@ import onnxruntime as ort
 from dotenv import load_dotenv
 from fastapi import FastAPI, HTTPException
 from PIL import Image
+from fastapi.staticfiles import StaticFiles
 from pydantic import BaseModel, Field
 
 # Load environment variables from .env if present
@@ -205,3 +206,6 @@ if __name__ == "__main__":
     import uvicorn
     port = int(os.environ.get("PORT", 7860))
     uvicorn.run("app:app", host="0.0.0.0", port=port)
+
+
+app.mount("/", StaticFiles(directory="frontend/dist", html=True), name="frontend")
