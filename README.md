@@ -1,3 +1,14 @@
+---
+title: SigmaSIgn
+emoji: 🤟
+colorFrom: blue
+colorTo: green
+sdk: gradio
+app_file: app.py
+pinned: false
+---
+
+
 # Sign language inference API
 
 Сервис скачивает модель из S3 по настройкам в `.env`, поднимает FastAPI и принимает запросы от Go-клиента (см. payload из `getRawLiteralFromAPI`).
