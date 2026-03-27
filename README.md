@@ -3,7 +3,8 @@ title: SigmaSIgn
 emoji: 🤟
 colorFrom: blue
 colorTo: green
-sdk: gradio
+sdk: docker
+app_port: 8085
 app_file: app.py
 pinned: false
 ---
