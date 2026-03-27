@@ -208,4 +208,4 @@ if __name__ == "__main__":
     uvicorn.run("app:app", host="0.0.0.0", port=port)
 
 
-app.mount("/", StaticFiles(directory="frontend/dist", html=True), name="frontend")
+app.mount("/", StaticFiles(directory="dist", html=True), name="frontend")
