@@ -164,8 +164,8 @@ if USE_MOCK:
     log.info('Mock mode enabled: model is not loaded; responses will be "(Это МОК)"')
 else:
     import os
-    if not os.path.exists(MODEL_PATH):
-        ensure_artifacts()
+    if not MODEL_PATH.exists():
+        raise RuntimeError(f"Model not found at {MODEL_PATH}")
     CLASS_NAMES = load_class_names(CLASS_LIST_PATH)
     MODEL = load_model(MODEL_PATH)
     MODEL_INPUT_NAME = MODEL.get_inputs()[0].name
